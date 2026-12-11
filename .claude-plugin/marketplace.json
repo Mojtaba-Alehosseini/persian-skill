@@ -1,0 +1,18 @@
+{
+  "name": "persian-skill",
+  "owner": {
+    "name": "Mojtaba Alehosseini",
+    "url": "https://github.com/Mojtaba-Alehosseini"
+  },
+  "metadata": {
+    "description": "The persian plugin: faithful English↔Persian translation, natural Persian writing, and correct Persian typography for AI."
+  },
+  "plugins": [
+    {
+      "name": "persian",
+      "source": "./",
+      "description": "Persian (Farsi) for AI: faithful English↔Persian translation, natural Persian answers, correct right-to-left display, نیم‌فاصله, letters, digits and punctuation, and right-to-left Word and PDF files.",
+      "category": "productivity"
+    }
+  ]
+}

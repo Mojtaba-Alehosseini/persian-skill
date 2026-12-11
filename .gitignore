@@ -4,3 +4,8 @@ __pycache__/
 # packaged zips are built from the tree, not committed
 persian.zip
 persian.skill
+
+# eval runs
+evals/results/
+# release builds
+dist/

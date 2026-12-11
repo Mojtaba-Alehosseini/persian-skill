@@ -1,0 +1,13 @@
+{
+  "name": "persian",
+  "version": "1.1.0",
+  "description": "Persian (Farsi) for AI: faithful English↔Persian translation, natural Persian answers, correct right-to-left display, نیم‌فاصله, letters, digits and punctuation, and right-to-left Word and PDF files.",
+  "author": {
+    "name": "Mojtaba Alehosseini",
+    "url": "https://github.com/Mojtaba-Alehosseini"
+  },
+  "homepage": "https://github.com/Mojtaba-Alehosseini/persian-skill",
+  "repository": "https://github.com/Mojtaba-Alehosseini/persian-skill",
+  "license": "MIT",
+  "keywords": ["persian", "farsi", "translation", "rtl", "zwnj", "typography", "localization"]
+}

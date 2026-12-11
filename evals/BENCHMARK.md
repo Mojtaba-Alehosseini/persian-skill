@@ -57,13 +57,13 @@ Every point of the gap came from four places:
 ## Method
 
 - **Model:** Claude Sonnet, identical in both conditions. Only the skill differs.
-- **Prompts:** the 11 evals in [`evals.json`](evals.json), unchanged, one per fresh agent
+- **Prompts:** the 11 evals in [`benchmark/evals-v1.json`](benchmark/evals-v1.json), unchanged, one per fresh agent
   with no shared context, so no eval primes another.
 - **With-skill condition:** the agent is told to read `SKILL.md`, follow its routing table
   into `references/`, and run the scripts. Nothing else.
 - **Without-skill condition:** the agent gets the user request and nothing else, and is
   told not to read any other file.
-- **Grading:** every eval's assertions were pre-written in `evals.json` *before* this
+- **Grading:** every eval's assertions were pre-written in `benchmark/evals-v1.json` *before* this
   benchmark existed. A separate Claude Opus grader saw the request, the assertions, and
   the anonymised outputs in shuffled order, with no indication of which condition produced
   which. Partial satisfaction counts as a fail.
