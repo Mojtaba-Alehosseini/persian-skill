@@ -299,6 +299,8 @@ def _fix_line(s, doc_fa, digits, keep_arabic, bump):
         i = m.start()
         if 0 < i < len(s) - 1 and s[i - 1].isdigit() and s[i + 1].isdigit():
             continue  # a separator inside a number (1,000), not sentence punctuation
+        if not fa_line and s[:i].rstrip()[-1:] in ("»", ")", "]", '"', "”", "'"):
+            continue  # an English sentence listing quoted Persian items keeps its own comma
         if _side(s, i - 1, -1) == "fa" and (_side(s, i + 1, 1) == "fa" or fa_line):
             out[i] = {",": "،", ";": "؛", "?": "؟"}[m.group(0)]
             bump("punct_to_persian", 1)

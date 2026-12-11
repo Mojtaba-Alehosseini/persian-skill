@@ -1,10 +1,10 @@
 # NOTICE: data sources, licensing, attribution
 
 The persian skill bundles small, hand-curated seed data and is designed to scale by ingesting the
-open-source banks below into `scripts/data/*.tsv` (format: EN <TAB> FA <TAB> note).
+open-source banks below into `skills/persian/scripts/data/*.tsv` (format: EN <TAB> FA <TAB> note).
 
 ## Currently bundled (seed, hand-curated)
-- `scripts/data/idioms.tsv`, `scripts/data/glossary.tsv`: term/idiom pairs authored for this
+- `skills/persian/scripts/data/idioms.tsv`, `skills/persian/scripts/data/glossary.tsv`: term/idiom pairs authored for this
   skill. No third-party text is redistributed.
 
 ## Approved for bundling (ingest to scale): verify each license at ingest time

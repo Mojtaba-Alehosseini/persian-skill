@@ -25,6 +25,10 @@ check("B1 VTT", fix("WEBVTT\n\n00:01.000 --> 00:04.000\nسلام , دوست"),
 # --- B2: English inside Persian lines -------------------------------------------
 check("B2 citation", fix("(Smith, 2020; Jones, 2021) را دید."), "(Smith, 2020; Jones, 2021) را دید.")
 
+check("B2 english sentence listing quoted Persian", fix("Patterns like («به عنوان یک…», «نقش مهمی») are common."),
+      "Patterns like («به عنوان یک…», «نقش مهمی») are common.")
+check("B2 same list in a Persian sentence", fix("نمونه‌ها: «یک», «دو» رایج‌اند."), "نمونه‌ها: «یک»، «دو» رایج‌اند.")
+
 # --- B3: glued «می» detection precision ------------------------------------------
 for w in ["میانجی", "مینی" + Z + "بوس", "میانسالی", "میهمانان", "میراث", "میکروب", "میزان"]:
     check("B3 no glued-mi for " + w, "maybe_glued_mi" in types("او " + w + " را دید."), False)
