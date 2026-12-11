@@ -28,6 +28,17 @@ check("B2 citation", fix("(Smith, 2020; Jones, 2021) را دید."), "(Smith, 20
 check("B2 english sentence listing quoted Persian", fix("Patterns like («به عنوان یک…», «نقش مهمی») are common."),
       "Patterns like («به عنوان یک…», «نقش مهمی») are common.")
 check("B2 same list in a Persian sentence", fix("نمونه‌ها: «یک», «دو» رایج‌اند."), "نمونه‌ها: «یک»، «دو» رایج‌اند.")
+check("B2 English list of Persian terms", fix("It fixes RTL, نیم‌فاصله, ی/ک, digits and punctuation."),
+      "It fixes RTL, نیم‌فاصله, ی/ک, digits and punctuation.")
+check("B2 English line with quoted Persian keeps its comma",
+      fix("He said «سلام» and left, then «خداحافظ»."), "He said «سلام» and left, then «خداحافظ».")
+check("B2 line that is only a Persian quote", fix("«چرا رفتی?»"), "«چرا رفتی؟»")
+check("B2 Persian list in quotes", fix("- «الف», «ب», «ج»"), "- «الف»، «ب»، «ج»")
+
+# --- B3b: «تر» that is not a comparative --------------------------------------
+check("B3b «تر و تمیز» is not flagged", "maybe_comparative_tar" in types("کلمه‌ها را مرتب و تر و تمیز تحویل داد."), False)
+check("B3b «تر و تازه» is not flagged", "maybe_comparative_tar" in types("خیلی تر و تازه بود."), False)
+check("B3b ambiguous «تر» is flagged", "maybe_comparative_tar" in types("لباسش تر شد."), True)
 
 # --- B3: glued «می» detection precision ------------------------------------------
 for w in ["میانجی", "مینی" + Z + "بوس", "میانسالی", "میهمانان", "میراث", "میکروب", "میزان"]:

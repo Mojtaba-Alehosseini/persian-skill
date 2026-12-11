@@ -251,7 +251,9 @@ def _fix_line(s, doc_fa, digits, keep_arabic, bump):
         bump(name, n)
 
     sub("[\ufb50-\ufdff\ufe70-\ufefe]+", lambda m: unicodedata.normalize("NFKC", m.group(0)), "presentation_forms")
-    fa, la = _counts(s)
+    fa, la = _counts(re.sub("«[^»]*»", "", s))   # quoted Persian examples do not make an English line Persian
+    if fa + la == 0:                              # ...but a line that is only quotes is judged by them
+        fa, la = _counts(s)
     fa_line = fa > 0 and fa >= la
 
     # broken half-spaces from Word, the web and OCR
@@ -295,8 +297,13 @@ def _fix_line(s, doc_fa, digits, keep_arabic, bump):
 
     # , ; ? belong to Persian when the nearest letter before them is Persian
     out = list(s)
+    commas = [m.start() for m in re.finditer(",", s)]
+    # In an English line, a list that has any English item keeps all its commas English.
+    latin_list = not fa_line and any(_side(s, j - 1, -1) == "la" or _side(s, j + 1, 1) == "la" for j in commas)
     for m in re.finditer(r"[,;?]", s):
         i = m.start()
+        if m.group(0) == "," and latin_list:
+            continue
         if 0 < i < len(s) - 1 and s[i - 1].isdigit() and s[i + 1].isdigit():
             continue  # a separator inside a number (1,000), not sentence punctuation
         if not fa_line and s[:i].rstrip()[-1:] in ("»", ")", "]", '"', "”", "'"):
@@ -436,6 +443,9 @@ def suggestions(text, style=False):
             continue
         masked, _spans = _mask(ln)
         for m in re.finditer("(?<=[" + PLD + "])[ ]+(تر)(?![" + PL + "])", masked):
+            if re.search("(?:^|[^" + PL + ZWNJ + "])و$", masked[:m.start()]) or \
+                    re.match("[ ]+و[ ]+(?:تمیز|خشک|تازه)", masked[m.end():]):
+                continue   # «و تر», «تر و تمیز», «تر و خشک»: not a comparative
             add("maybe_comparative_tar", "space + «تر»: join as «‌تر» if comparative; leave it if it means 'wet'.",
                 masked[max(0, m.start() - 12):m.end() + 3])
         for m in re.finditer("(?<![" + PL + ZWNJ + "])(ن?می[" + PL + "]+)", masked):
