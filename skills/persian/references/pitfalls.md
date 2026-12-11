@@ -9,7 +9,7 @@ with none of these forms can read as unnatural as a text full of them. P59 is th
 applies to every sentence.
 
 P-numbers are stable IDs used elsewhere in the skill. Never renumber or reuse them. IDs run P1 to
-P63; P27 and P30 were retired, so there are 61 rules. P59 comes first because it governs the rest.
+P64; P27 and P30 were retired, so there are 62 rules. P59 comes first because it governs the rest.
 
 Three parts: the rule catalog, worked EN→FA exemplars, and at the end the liberties that published
 translators took. The liberties keep their P-numbers but are not applied by default. The published
@@ -285,6 +285,9 @@ pain; both published translations have «به‌به!».
 | dismay | oh no | «ای وای» |
 | hesitation | well, um | «خب»، «اِم» |
 
+Don't copy the sound: «اوه» in Persian means "whoa, that much!", so an "Oh!" of pain or fear is «آخ!» or
+«وای!», not «اوه!».
+
 ## P62 · Don't add places, feelings or intensity
 Drafts tend to make a scene more vivid than the source. Keep the source's vagueness and its level
 of emotion (P59).
@@ -298,6 +301,16 @@ meaning (P59) and change the picture, or use plain words.
 - *hands back words combed and shiny* → ✓ «کلمه‌ها را مرتب و تر و تمیز تحویل می‌دهد» ✗ «کلمه‌ها را شانه‌زده و براق …» <!-- persian-lint: ignore -->
 - Keep the image when Persian uses the same one: *a heart of stone* → «دلی از سنگ».
 - Abstract words need the same check: *wit* (quick, clever use of words) → «ظرافت کلام» or «بذله‌گویی», not «بدیهه» (improvisation).
+
+## P64 · Kinship words: Persian says which side
+English *uncle, aunt, cousin, in-law* do not say whose side; Persian must. Take the side from the
+story (earlier mentions, names, the family tree). If it is truly unknown, choose one and keep it
+the same in the whole text.
+- uncle: father's brother «عمو», mother's brother «دایی»; aunt: «عمه» (father's side), «خاله» (mother's side)
+- cousin: «پسرعمو»، «دخترخاله»، … by side and sex
+- *great-grandfather* → «پدرِ پدربزرگ» (or «جدّ»), not «پدربزرگِ پدربزرگ»
+- *brother-in-law* → «برادرزن»، «برادرشوهر»، «شوهرخواهر» or «باجناق», by who is married to whom
+- Afghan and Persian forms in an English source (*Kaka, Khala, Agha*) stay as «کاکا»، «خاله»، «آغا».
 
 ---
 

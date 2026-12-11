@@ -44,7 +44,7 @@ For a line or two, translate directly. For anything longer or important:
    where its sense fits. For a long text, first build a sheet of names and terms and keep it fixed.
 2. **Draft for meaning.** Re-segment into Persian sentences freely, but keep every piece of content,
    every qualifier and hedge (*only*, *can*, *may*, *about*) and the tense (P59). Then apply the
-   checklist below; the catalogue with examples is `references/pitfalls.md` (61 rules).
+   checklist below; the catalogue with examples is `references/pitfalls.md` (62 rules).
 3. **Review once, inline.** Read the draft against the source sentence by sentence: anything added,
    dropped, softened or shifted? Then read it as a Persian reader would (`references/review-lenses.md`).
    For a long or high-stakes text, when the user wants it, one helper may back-translate the
