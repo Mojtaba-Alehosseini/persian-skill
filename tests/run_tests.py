@@ -7,7 +7,7 @@ import traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import harness  # noqa: E402
 
-MODULES = ["test_legacy", "test_battery", "test_regressions"]
+MODULES = ["test_legacy", "test_battery", "test_regressions", "test_files", "test_lookup"]
 for name in MODULES:
     try:
         importlib.import_module(name)

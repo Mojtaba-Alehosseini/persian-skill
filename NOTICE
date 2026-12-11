@@ -1,11 +1,16 @@
 # NOTICE: data sources, licensing, attribution
 
 The persian skill bundles small, hand-curated seed data and is designed to scale by ingesting the
-open-source banks below into `skills/persian/scripts/data/*.tsv` (format: EN <TAB> FA <TAB> note).
+open-source banks below into `skills/persian/scripts/data/*.tsv` (format: EN <TAB> FA <TAB> sense <TAB> note <TAB> optional match regex).
 
 ## Currently bundled (seed, hand-curated)
 - `skills/persian/scripts/data/idioms.tsv`, `skills/persian/scripts/data/glossary.tsv`: term/idiom pairs authored for this
   skill. No third-party text is redistributed.
+
+## Bundled font
+- `skills/persian/assets/fonts/Vazirmatn-Regular.ttf`, `Vazirmatn-Bold.ttf` (v33.003): Vazirmatn by
+  Saber Rastikerdar, https://github.com/rastikerdar/vazirmatn, SIL Open Font License 1.1
+  (`skills/persian/assets/fonts/OFL.txt`). Used only to render PDF, Word and image output.
 
 ## Approved for bundling (ingest to scale): verify each license at ingest time
 - **PersianIdioms / Idiom_Translation** (Rezaeimanesh et al., NAACL 2025): ~2,200 FA idioms

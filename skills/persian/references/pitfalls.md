@@ -1,28 +1,53 @@
 # pitfalls.md: what machine Persian gets wrong, and the idiomatic fix
 
-Each rule comes from a real difference between a model's first draft and a published
-professional translation (Ghabraei's *Kite Runner*, Haghighat's *Interpreter of Maladies*, and
-others). ✗ = avoid, ✓ = use.
+Each rule comes from a real difference between a model's draft and a published professional
+translation (Ghabraei's *Kite Runner*, Haghighat's *Interpreter of Maladies*, and others), or from a
+test of this skill. ✗ = avoid, ✓ = use, "also fine" = a second correct option.
 
-P-numbers are stable IDs used elsewhere in the skill. Never renumber or reuse them. There are 56
-rules; IDs run P1 to P58 because P27 and P30 were retired. The gaps are intentional.
+These rules correct common machine habits. Apply one only where a draft shows the habit: a text
+with none of these forms can read as unnatural as a text full of them. P59 is the exception; it
+applies to every sentence.
 
-Two parts: the rule catalog, then a set of worked EN↔FA exemplars at the end, cross-linked to the
-rules. The published translations are a style model, not a content model: they were printed in
-Iran and sometimes cut or soften alcohol, sex, and politics. Copy their craft, not their omissions
-(see P24 and the verification checklist in `review-lenses.md`).
+P-numbers are stable IDs used elsewhere in the skill. Never renumber or reuse them. IDs run P1 to
+P63; P27 and P30 were retired, so there are 61 rules. P59 comes first because it governs the rest.
 
-## P1 · English it-clefts → plain Persian sentence
-"It was X that Y" / "it's X my fingers are curled around" must not be calqued with
-«این … است که …». Persian prefers a plain S-O-V clause.
-- EN: *it's Rahim Khan's pinky my fingers are curled around*
-- ✗ این انگشتِ کوچکِ رحیم‌خان است که انگشتانم دورش حلقه شده
-- ✓ دستم انگشتِ کوچکِ رحیم‌خان را گرفته بود
+Three parts: the rule catalog, worked EN→FA exemplars, and at the end the liberties that published
+translators took. The liberties keep their P-numbers but are not applied by default. The published
+translations are a style model, not a content model: they were printed in Iran, sometimes cut or
+soften alcohol, sex, and politics, and sometimes add or drop details. Copy their craft, not their
+omissions or additions (P24, P59, and the verification checklist in `review-lenses.md`).
 
-## P2 · Drop redundant or implied words
-Persian routinely omits what English states explicitly when context carries it.
-- EN: *my parents' wedding night* → ✓ عروسیِ پدر و مادرم (the «شب» is usually dropped)
-- Models tend to translate every word («شبِ عروسی»), which reads over-literal.
+## P59 · Fidelity first: add nothing, drop nothing ⭐
+This rule outranks every other rule in this file and any style preference. In a test on *The
+Little Prince*, the skill made drafts more natural but not more accurate: they dropped "only",
+"can" and "begin", and added places and feelings.
+- Keep every piece of content: each fact, image, qualifier and hedge. Small words carry meaning:
+  *only, just, can, may, begin, almost, still, even, enough, at least*.
+- Add nothing: no place, feeling, intensity, reason or quotation that the source doesn't have (P62).
+- Keep tense and aspect. Past narration stays past; a habit stays a habit («می‌گفت»); a single act
+  stays single. Persian reported speech keeps the speaker's own tense; that is the same time, not
+  a change (P56).
+- Reorder and re-segment freely (P5): move clauses, split or join sentences, change parts of
+  speech. The test is whether every piece of content is still there.
+- Grammar words are not content. Leaving out what Persian marks another way is not an omission: a
+  subject pronoun the verb already carries («رفتم», not «من رفتم»), English articles, a dummy *it*
+  (*it is raining* → «باران می‌آید»).
+- Hedges keep their strength: *suggests* is not *shows*, *may* is not *does* (`lexicon.md`, hedge
+  table).
+
+From the test:
+- *He can say to himself* → ✓ «می‌تواند با خودش بگوید» ✗ «با خودش می‌گوید» (drops "can")
+- *it is enough to make him happy just to look at the stars* → ✓ «کافی است فقط به ستاره‌ها نگاه کند تا خوشحال شود» ✗ «همین‌که به ستاره‌ها نگاه کند خوشحال می‌شود» (drops "enough" and "just")
+- *If it is only a sprout of radish* → ✓ «اگر فقط جوانهٔ تربچه باشد» ✗ «اگر جوانهٔ تربچه باشد» (drops "only")
+- *will begin to push a sprig upward* → ✓ «شروع می‌کند جوانه‌ای را بالا بفرستد» ✗ «جوانه‌ای را بالا می‌فرستد» (drops "begin")
+
+## P1 · English it-clefts: usually a plain sentence
+English "It was X that Y" often marks only mild emphasis. A mechanical «این … است که …» reads
+translated, so carry the emphasis with word order or a contrast word instead. Keep «… است که …»
+when it marks real contrast and reads naturally: «اوست که باید تصمیم بگیرد».
+- EN: *I'm in his arms, but it's Rahim Khan's pinky my fingers are curled around.*
+- ✗ در بغلش هستم، اما این انگشت کوچک رحیم‌خان است که انگشتانم دورش حلقه شده
+- ✓ در بغلش هستم، اما انگشت‌هایم دور انگشت کوچک رحیم‌خان حلقه شده
 
 ## P3 · Prefer a predicate verb over a bare adjective string
 - EN: *looking tired and grim*
@@ -30,98 +55,107 @@ Persian routinely omits what English states explicitly when context carries it.
 - ✓ خسته و گرفته به نظر می‌رسید
 
 ## P4 · Collocation-aware word choice
-- business partner → ✓ شریکِ تجاری (not شریکِ کاری)
-- grim (this context) → ✓ گرفته (not عبوس)
+- business partner → ✓ شریک تجاری (not شریک کاری)
+- grim (of a face or mood) → ✓ گرفته (not عبوس)
 
 ## P5 · Re-segment sentences to Persian rhythm
-Don't preserve English dashes or clause order. The published translation folded "I'm in his arms"
+English dashes and clause order needn't survive. The published translation folded "I'm in his arms"
 into the previous clause («در بغل بابا») and gave the pinky image its own short sentence. Persian
-narration favors shorter, re-segmented clauses over one long English period.
+narration favors shorter, re-segmented clauses over one long English period. Re-segmenting moves
+content around; it never drops any (P59).
 
-## P6 · Verb-final information order (don't mimic English fronting)
-English "Upstairs was my bedroom…" fronts the location. Persian puts the subject first and the
-locative plus copula last.
-- ✗ طبقهٔ بالا اتاقِ خوابِ من … قرار داشت
-- ✓ اتاقِ خواب من … در طبقهٔ بالا بود
+## P6 · Place first or subject first: both are Persian
+English "Upstairs was my bedroom…" fronts the place. Persian can front it too when describing a
+house («طبقهٔ بالا اتاق من بود»), or start with the subject («اتاق من طبقهٔ بالا بود»). What reads
+translated is a long subject stacked before the verb, or «قرار داشت» for a plain "was" in
+narration. Exemplar 4 splits the long list instead.
 
 ## P7 · Established Persian term over calque
-- "the smoking room" → ✓ اتاقِ دخانیات (not اتاقِ سیگار)
+- "the smoking room" → ✓ اتاق سیگار (the everyday term, used on signs) · اتاق دخانیات (literary; the published Kite Runner choice)
 - "business" (as a topic of conversation) → ✓ کسب‌وکار (not تجارت)
 
 ## P8 · Casual dialogue → colloquial Persian (register)
-Flat, literal dialogue is the number-one tell of machine Persian. Match the speaker's tone, and
-match *this* speaker, not a generic one.
+Flat, literal dialogue is one of the clearest tells of machine Persian. Match the speaker's tone,
+and match *this* speaker, not a generic one.
 - EN: "Go on, now," he'd say.
 - ✗ «برو دیگر، حالا»
-- ✓ «برو دیگه، یالا.» (neutral parent) · «بزن بچاک.» (gruff, dismissive; the published Kite Runner choice)
+- ✓ «برو دیگه، یالا.» (neutral parent) · «بزن بچاک.» (gruff, and ruder than the source; the published Kite Runner choice)
 
-## P9 · Restructure "ask if I could X" → «اجازه خواستن که …»
-- EN: Sometimes I asked Baba if I could sit with them
-- ✗ گاهی از بابا می‌پرسیدم می‌توانم پیششان بنشینم یا نه
-- ✓ گاهی از بابا می‌خواستم اجازه بدهد من هم بروم پیششان
+## P9 · "Ask if I could X": «اجازه خواستن» when the point is permission
+- EN: *Sometimes I asked Baba if I could sit with them*
+- ✓ گاهی از بابا اجازه می‌خواستم پیششان بنشینم
+- also fine: گاهی از بابا می‌پرسیدم می‌توانم پیششان بنشینم یا نه
 
-## P10 · Reflexive «خود» for "their/his own" where it reads cleaner
-- their pipes / their favorite topics → ✓ پیپ‌های خود / موضوعِ دلخواهِ خود (often better than پیپ‌هایشان)
+## P10 · «خود» or the clitic for "their / his own"
+In formal written narration, «خود» can stand in for a clitic and read cleaner: «پیپ‌های خود»,
+«موضوع دلخواه خود». In neutral prose and in dialogue the clitic is the default («پیپ‌هایشان»).
+Don't add a reflexive that Persian doesn't need: *washed his hands* → «دستش را شست», not «دستان
+خود را شست». This is the canonical rule; `ai-tells.md` §2 points here.
 
-## P11 · "had just X when Y" → simultaneity frame, often nominalized
-Don't calque as «تازه X بود که Y». Persian prefers a simultaneity frame and often nominalizes X.
-- EN: The microwave had just beeped when the lights went out
-- ✗ مایکروفر تازه بوق زده بود که چراغ‌ها خاموش شد
-- ✓ همزمان با صدای بوقِ مایکروفر، برق رفت
+## P11 · "had just X when Y" → «تازه … بود که …»
+The native Persian frame, and it keeps the order of events.
+- EN: *The microwave had just beeped when the lights went out*
+- ✓ مایکروفر تازه بوق زده بود که برق رفت
+- ✗ همزمان با صدای بوق مایکروفر، برق رفت (*at the same time as* shifts the timing; the published choice)
 
 ## P12 · Natural collocations for everyday events
-- "the lights went out" → ✓ برق رفت (not چراغ‌ها خاموش شد)
+- "the lights went out", in a power cut → ✓ برق رفت. For lights switched off, or stage lights: چراغ‌ها خاموش شد
 - "the music disappeared/stopped" → ✓ موسیقی قطع شد (not موسیقی ناپدید شد)
 
 ## P13 · Stock exclamations and suggestion frames: use the Persian idiom
 - "Perfect timing" → ✓ چه به‌موقع! (not «زمان‌بندی عالی»)
 - "How about [doing X]?" (a suggestion) → ✓ موافقی…؟ / چطوره…؟ (not «نظرت چیست که…»)
-- "tell each other" → ✓ به هم بگوییم (not «به یکدیگر بگوییم»)
+- "tell each other", in dialogue → ✓ به هم بگوییم. In written prose «به یکدیگر» is right too.
 
-## P14 · Collapse English relative clauses into Persian nominalization
-"…at a hall where a group of poets were giving a recital" compresses into a noun phrase.
-- ✗ …در تالاری که گروهی از شاعران بنگالی در حال شعرخوانی بودند
-- ✓ …در سالن کنفرانسی هنگام شعرخوانیِ تعدادی از شاعران بنگالی
+## P14 · Relative clauses: compress to set the scene, keep «که» when the clause moves
+A relative clause that only sets the scene can compress into a noun phrase. Keep a «که» clause
+when it carries action or flows; compressing everything reads stiff (P29). This is the canonical
+rule.
+- EN: *…at a lecture hall where a group of Bengali poets were giving a recital*
+- ✗ …در تالاری که گروهی از شاعران بنگالی در حال شعرخوانی بودند (stiff «در حال … بودن»)
+- ✓ …در سالن سخنرانی‌ای، هنگام شعرخوانی گروهی از شاعران بنگالی
+- also fine: …در سالن سخنرانی‌ای که گروهی از شاعران بنگالی آنجا شعر می‌خواندند
 
-## P15 · English -ing participles → Persian coordinate finite verbs
-"ran the water, **soaking** the knife". Don't calque with «در حالِ …».
-- ✗ آب را باز کرد، در حالی که چاقو را خیس می‌کرد
+## P15 · English -ing participles → coordinate finite verbs
+"ran the water, **soaking** the knife": the second action follows the first, so Persian joins two
+finite verbs with «و». Avoid the «در حالِ + verbal noun» calque. «در حالی که» is right for real
+background or contrast (P38), not for an action that follows the main one. This is the canonical
+rule.
+- ✗ شیر را باز کرد، در حال خیس کردن چاقو
 - ✓ شیر را باز کرد و چاقو را در آب گذاشت
 
-## P16 · Drop light head-nouns; name the character in close POV
-- "a **trick** he'd learned" → ✓ این را … یاد گرفته بود (drop «ترفند»)
-- When English "his/her" clearly points to a named character, Persian may use the name for
-  clarity: «اسمِ شوکمار» over bare «اسمش». (شوکمار = Shukumar, شُبا = Shoba: names, not pronouns.)
+## P16 · Light head nouns; naming the character
+- Drop a head noun only when it is empty: *the process of baking* → «پختن», *the fact that he
+  left* → «اینکه رفت». Keep it when it carries meaning: *a trick he'd learned* → «ترفندی که یاد
+  گرفته بود». The published «این را … یاد گرفته بود» drops "trick".
+- When English "his/her" clearly points to a named character in close point of view, Persian may
+  use the name for clarity: «اسم شوکمار» over bare «اسمش». (شوکمار = Shukumar, شُبا = Shoba:
+  names, not pronouns.)
 
 ## P17 · Domain and culinary vocabulary: use the real Persian term
-- "ribbons of fat" (from lamb) → ✓ باریکه‌های چربی / دنبه (not «روبان‌های چربی»)
+- "ribbons of fat" (on lamb) → ✓ باریکه‌های چربی (not «روبان‌های چربی»). «دنبه» is tail fat, a different thing.
 - "rubbed/sliced a lemon" → ✓ لیمو را قاچ کرد و مالید
 
-## P18 · Render by sense when the literal is flat (use sparingly)
-- "But it wasn't a consolation." → ✓ اما این فکرها دیگر فایده‌ای نداشت (functional, not literal «تسلی»)
-- This is a translator's liberty. Prefer fidelity unless the literal reads dead.
+## P19 · Units and measurements
+Converting a unit changes the text, so it is a translation decision; SKILL.md has the policy. With
+no policy from the user: keep the source unit, add the metric value in parentheses at the first
+mention, and say so in your note.
+- "three feet of snow" → ✓ سه فوت (حدود ۹۰ سانتی‌متر) برف
+- metric only, when the user chose it: حدود یک متر برف
 
-## P19 · Localize units and measurements
-- "three feet" of snow → ✓ حدود یک متر (imperial → metric for Persian readers)
-- Converting changes meaning, so confirm the unit policy with the user (see SKILL.md).
-
-## P20 · Flatten varied English dialogue tags
-- suggested / conceded / announced / recalled → usually ✓ گفت (specify the manner only when it matters)
+## P20 · Dialogue tags in fiction: «گفت» unless the verb carries meaning
+English fiction varies its tags for style (*suggested, recalled, added*); Persian narration repeats
+«گفت» without strain. Keep the verb when it adds content: *announced* → «اعلام کرد», *conceded* →
+«قبول کرد», *whispered* → «آهسته گفت». In news, legal and academic text keep every reporting
+verb's meaning: *claimed*, *said* and *confirmed* are different claims.
 
 ## P21 · Spoken-register immediate intention: «… رفتم»
-- "I'm going to shower" (leaving right now) → ✓ من رفتم دوش بگیرم (past form carries immediate intention)
-- Also compress redundant dialogue tails ("…before the lights go", "I'll be down").
+- "I'm going to shower" (leaving right now) → ✓ من رفتم دوش بگیرم (the past form carries immediate intention)
+- Keep the rest of the line: *…before the lights go* → «… تا برق نرفته».
 
 ## P22 · "treat X (inanimate) as if" → recast to manner
 - ✗ با خانه طوری رفتار می‌کرد که انگار هتل است
 - ✓ رفتارش در خانه طوری بود که انگار در هتل زندگی می‌کند
-
-## P23 · Cultural localization: domesticate, but with care
-- place names: "Haymarket" → «بازار» (+ footnote if the name matters)
-- produce: artichokes → «کنگر فرنگی» (plain «کنگر» is a different plant); plums → «آلو» («آلوچه»
-  only for the small sour kind)
-- Don't lose needed specificity: yams → «سیب‌زمینی» loses the meaning. Keep the term and footnote it
-  when it matters.
 
 ## P24 · The gold is not infallible: verify names, geography, numbers against the source
 Even master translations slip, and published Iranian editions are sometimes censored. Re-check
@@ -129,37 +163,34 @@ proper nouns, places, numbers, and any softened content against the English. Nev
 error or an omission.
 - observed: "the Charles" (a river) → «خیابان چارلز» (a street); "missing teeth" → «دندان… درنیامده»
 
-## P25 · Add affective particles where Persian colors emotion
-- "It must have been so hot" (the baby) → ✓ فکر می‌کنم طفلکی … داشت می‌سوخت
-  (add «طفلکی / بیچاره»; epistemic "must have" → «فکر می‌کنم / حتماً»)
-
-## P26 · English indirect speech → Persian direct quotation
-- "She thanked him." → ✓ گفت: «متشکرم!»
-
 ## P28 · Colloquial speech markers (casual dialogue register)
-- «یارو» = "the guy"; intensifier «حسابی» ("knew it well" → «حسابی بلد بود»)
-- frame «از آن …هایی که» = "one of those … who"; casual loanwords are fine in speech («کپی کردن»)
+- «یارو» = *the guy*; intensifier «حسابی» (*knew it well* → «حسابی بلد بود»)
+- frame «از آن …هایی که» = *one of those … who*; casual loanwords are fine in speech («کپی کردن»)
 
-## P29 · High or emotional register: dignified and clear, not ornate
-- Keep «که» relative clauses when they flow (don't mechanically nominalize); front the cause «به خاطر…»
-- Prefer «گریه کردند» over the bookish «گریستند»
+## P29 · Emotional scenes: dignified and clear, not ornate
+At an emotional peak, modern prose stays plain: «گریه کردند» reads truer than the bookish
+«گریستند», which belongs to a literary or classic register (`register-guide.md`). Keep «که»
+clauses when they flow (P14); front the cause with «به خاطر…».
 
-## P31 · English zeugma → split into parallel concrete Persian phrases
+## P31 · English zeugma → split into parallel Persian phrases
 "bearing confections in his pocket and hopes … of his family": one English verb can't carry a
-concrete and an abstract object in Persian. Split and give each a home.
-- ✓ «در جیبش شکلات و شیرینی داشت و در قلبش آرزوی شنیدن خبری از خانواده‌اش»
+concrete and an abstract object in Persian. Give each object its own verb, and add no new image.
+- ✓ «در جیبش شکلات و شیرینی داشت و امیدوار بود خبری از خانواده‌اش بشنود»
+- The published «… و در قلبش آرزوی شنیدن خبری از خانواده‌اش» adds *in his heart*; fine only in a free literary rendering.
 
-## P32 · English agentless passive → Persian impersonal ACTIVE (3rd plural) ⭐
-Persian strongly prefers active. Render "X was done" with the third-plural ending «…ند», not «… شد».
-- "Teachers were dragged… and shot" → ✓ «معلم‌ها را … کشاندند و … کشتند» (not «کشته شدند»)
-- One of the most frequent machine-Persian tells. Check every passive.
+## P32 · Agentless passive: third-plural active for unnamed people, «شد» where Persian uses it ⭐
+In narration and dialogue, when unnamed people did the action, Persian usually prefers the
+third-plural active:
+- "The teachers were dragged out and shot" → ✓ «معلم‌ها را بیرون کشیدند و تیرباران کردند» («تیرباران شدند» is also correct)
 
-## P33 · Explicitate unfamiliar foreign concepts (institutions, education, objects)
-Spell out a foreign concept for the Persian reader instead of transliterating it, unless the
-loanword is already established.
-- "graduate dormitory" → «خوابگاه دانشجویان تحصیلات تکمیلی»
-- "comic books" → «کتاب‌های کمیک / مصور» («کمیک» is established; «طنز» is wrong)
-- Often pairs with recasting: "didn't own a stove" → «شرایط پختن غذا فراهم نبود»
+Keep «… شد» where Persian uses it:
+- no human agent, or an accident: "Three people were killed in the earthquake" → ✓ «سه نفر در زلزله کشته شدند» («کشتند» would add killers)
+- set verbs: «جلسه لغو شد»، «در ۱۳۵۰ متولد شد»، «قانون تصویب شد»
+- news, scientific, legal and technical text: «نمونه‌ها تا ۸۰ درجه گرم شدند»
+
+Never add an agent the source doesn't have. «توسط» before a named agent usually reads translated;
+make that sentence active (`ai-tells.md` §1). This is a common machine habit in narration, so check
+passives there; in news, science and legal text «شد» is the norm.
 
 ## P34 · Dialogue: front the action-beat and attribution before the quote
 English: "…," he said, brushing salt from his beard. Persian often leads with it.
@@ -168,11 +199,12 @@ English: "…," he said, brushing salt from his beard. Persian often leads with 
 ## P35 · «چرا» affirms a NEGATIVE question ⭐
 "Isn't X…?" answered in the affirmative → «چرا» (not «بله»).
 - "Isn't 1947 the independence date?" → «مگر … نیست؟» → ✓ «چرا، هست.»
-- A uniquely Persian Q&A move that models routinely get wrong.
+- A uniquely Persian Q&A move that models often get wrong.
 
 ## P36 · Merge "but X. Therefore Y." into one causal Persian clause
 - "…Bengali, but he is a Muslim. Therefore he lives in East Pakistan" →
-  ✓ «یک بنگالی است؛ ولی چون مسلمان است، در شرق پاکستان زندگی می‌کند»
+  ✓ «بنگالی است، ولی چون مسلمان است در پاکستان شرقی زندگی می‌کند»
+- «پاکستان شرقی» is the place name (East Pakistan); «شرق پاکستان» would mean "the east of Pakistan".
 - Related: name symbols and gestures. "drawing an X" → «ضربدر کشید»
 
 ## P37 · Anchor a floating English possessive idiom to a Persian idiom
@@ -181,41 +213,27 @@ English: "…," he said, brushing salt from his beard. Persian often leads with 
   for "all I own": «دار و ندار».
 
 ## P38 · Re-architect long periodic sentences around their endpoint
-- Front the goal «برای رسیدن به انگلیس…»; background secondary clauses with «در حالی که…»
-
-## P39 · Add an implied motion or gathering verb to make a tableau physical
-- "ate on a table" → «دورِ میز حلقه می‌زدیم و با دست می‌خوردیم»
+- Front the goal «برای رسیدن به انگلیس…»; background secondary clauses with «در حالی که…» (P15)
 
 ## P40 · "establish ourselves / make it" → ambition idiom «به جایی رسیدن» (not «خود را تثبیت کردن»)
 
-## P41 · Unpack phrasal verbs into physical components
-- "moved out" → «اثاثش را جمع می‌کرد و می‌رفت»
-
 ## P42 · Life events: "my turn came" → «نوبت به من رسید»; age via «…سالگی»
 
-## P43 · "I was honored / it was an honor" (stative) → property of the thing, or the plain idiom
-- «کار… اعتبارآفرین بود» (the published choice for a job that brought prestige)
-- default in dialogue: «باعث افتخارم بود»
+## P43 · "I was honored / it was an honor"
+- default, in dialogue: «باعث افتخارم بود» / «افتخار می‌کردم»
+- The published «کار… اعتبارآفرین بود» (for a job that brought prestige) turns honor into prestige; use it only in a free literary rendering.
 
 ## P44 · "on a budget" → a behavior clause «حواسم به خرجم بود» or «با پول کم»
 
-## P45 · Unpack cultural metonyms to their referent
-- "an English cup of tea" (= gentility) → «آداب و رسومِ انگلیسی»
-
-## P46 · Replace a bare colon or juxtaposition with an explicit causal link
-- "a holiday: men had landed on the moon" → «به افتخارِ…»
+## P46 · A bare colon or juxtaposition can become an explicit link
+- "a holiday: men had landed on the moon" → «… به افتخار فرود انسان روی ماه»
+- Use the link the context supports. When it is unclear, the neutral «چون» keeps the meaning without adding a reason.
 
 ## P47 · Inanimate "contain/have" + list → split by real relation, animate verbs
 - A wall cross gets its own sentence: «… نصب شده بود»
 
-## P48 · Reported notice → verbatim signboard text (quoted)
-- "a sign said cooking was forbidden" → «تابلوی «آشپزی اکیداً ممنوع!»»
-
 ## P49 · Sensory adjective → impact verb
-- "horns, shrill and prolonged" → «بوقِ ممتد… گوشِ آدم را می‌خراشید»
-
-## P50 · Abstract subject → concrete sense-data
-- "sirens heralded endless emergencies" → «صدای آژیر و نورِ چراغ‌گردان… تمامی نداشت»
+- "horns, shrill and prolonged" → «بوق ممتد… گوش آدم را می‌خراشید». Plain and equally faithful: «بوق‌های ممتد و گوش‌خراش»
 
 ## P51 · Keep rhetorical anaphora when it IS the point; localize each tail
 - "no…no…no…" → «نه… و نه…» with each idiom localized
@@ -223,19 +241,21 @@ English: "…," he said, brushing salt from his beard. Persian often leads with 
 ## P52 · "X was new to me" → «X برایم تازگی داشت»
 
 ## P53 · Weld "her voice was [manner]" into the speech verb; use the Persian phone idiom
-- "Who is speaking?" → «بله، شما؟» / «بفرمایید؟»; "voice bold/clamorous" → «با صدای خشک جیغ کشید»
+- "Who is speaking?" → «بله، شما؟» / «بفرمایید؟»
+- "her voice bold and clamorous" → «با صدای بلند و بی‌پروا گفت». Keep the manner: the published «با صدای خشک جیغ کشید» changes it.
 
 ## P54 · Assign تو vs شما by the social dynamic, not the phrase's dictionary register
 - brusque landlady → clipped «بله؟» + «تو»
 
-## P55 · Manner adverb on a dialogue tag → reason-phrase adjunct
-- "adding tentatively" → «محضِ احتیاط اضافه کردم» (not «با تردید»)
+## P56 · Reported speech keeps the speaker's tense
+English shifts the tense back in reported speech; Persian keeps the tense the speaker used. The
+time meant is the same, so this is not a tense change (P59).
+- "He said the bridge had collapsed" → ✓ «گفت پل فرو ریخته است» (more natural than «… فرو ریخته بود»)
 
-## P56 · Reported gossip stays present-perfect «…شده است» (live-news feel), not past «بود»
-- "her husband had fallen in love" → «عاشق زن دیگری شده است»
-
-## P57 · English concessive "Not that I X" → plain Persian negative
-- → «من سرزنشش نمی‌کنم» (not «نه اینکه سرزنشش کنم»)
+## P57 · "Not that I X" → «نه اینکه …»
+«نه اینکه …» is natural Persian and keeps the concession.
+- "Not that I blame her" → ✓ «نه اینکه سرزنشش کنم»
+- A plain negative («سرزنشش نمی‌کنم») drops the *not that* turn; use it only when the next clause carries the concession.
 
 ## P58 · Address term or endearment fronts service talk
 In Persian service dialogue the endearment leads and the offer follows. Don't bury «عزیزم / جانم»
@@ -243,46 +263,84 @@ mid-sentence.
 - "What can I get you, honey?" → ✓ «عزیزم، چی برات بیارم؟» (formal: «عزیزم، چه میل دارید؟»)
 - ✗ «چه چیزی می‌توانم برایتان بیاورم، عزیزم؟» (calques English word order, flat register)
 
+## P60 · Famous works: keep the canonical terms of the established translation
+When a book, film or series has a well-known Persian translation, readers know its key recurring
+terms. Use those terms and names; translate the sentences yourself.
+- *The Little Prince*: *grown-ups* → «آدم‌بزرگ‌ها» (not «بزرگ‌ترها»); *tame* → «اهلی کردن»; the title character → «شازده کوچولو». Najafi and Ghazi agree on all three.
+- In other texts «بزرگ‌ترها» is the ordinary word (exemplar 6).
+- If you aren't sure a term is the established one, use your own rendering and say so in the note.
+
+## P61 · Interjections: translate the function, not the sound
+A Persian interjection that looks like the English one may mean something else. «آه» is pain,
+sorrow or a sigh. A draft that rendered the conceited man's delighted "Ah! Ah!" as «آه! آه!» read as
+pain; both published translations have «به‌به!».
+
+| Function | English | Persian |
+|---|---|---|
+| realization | ah, oh (I see) | «آهان»، «عجب» |
+| delight, admiration | ah, oh, wow | «به‌به»، «وای» |
+| surprise | oh! | «اِ»، «عجب»، «وای» |
+| pain | ow, ouch | «آخ»، «آی» |
+| sorrow, a sigh | ah, alas | «آه»، «افسوس» |
+| dismay | oh no | «ای وای» |
+| hesitation | well, um | «خب»، «اِم» |
+
+## P62 · Don't add places, feelings or intensity
+Drafts tend to make a scene more vivid than the source. Keep the source's vagueness and its level
+of emotion (P59).
+- *Somewhere, my flower is there* → ✓ «گل من یک جایی آنجاست» ✗ «… یک جایی آن بالاست» (adds "up")
+- *they rush about* → ✓ «این‌طرف و آن‌طرف می‌دوند» ✗ «هول می‌شوند» (adds panic)
+- *mere holes dug in the sand* → ✓ «فقط گودال‌هایی هستند که در شن کنده‌اند» ✗ «فقط چند حفره‌اند» (*mere* became *a few*)
+
+## P63 · English images that Persian doesn't use: re-express, don't copy
+A metaphor that works in English can read as nonsense, or as another image, in Persian. Keep the
+meaning (P59) and change the picture, or use plain words.
+- *hands back words combed and shiny* → ✓ «کلمه‌ها را مرتب و تر و تمیز تحویل می‌دهد» ✗ «کلمه‌ها را شانه‌زده و براق …» <!-- persian-lint: ignore -->
+- Keep the image when Persian uses the same one: *a heart of stone* → «دلی از سنگ».
+- Abstract words need the same check: *wit* (quick, clever use of words) → «ظرافت کلام» or «بذله‌گویی», not «بدیهه» (improvisation).
+
 ---
 
 # Worked exemplars (aligned EN↔FA)
 
-Full worked examples of idiomatic EN→FA. P-numbers point to the rule.
+Faithful, idiomatic EN→FA, adapted from published translations. Where the published text took a
+liberty or slipped, the exemplar keeps the meaning and the note says what the print did.
+P-numbers point to the rule.
 
 **1.**
 EN: There was a picture of my parents' wedding night, Baba dashing in his black suit and my mother a smiling young princess in white.
-FA: عکسی از عروسیِ پدر و مادرم هم بود. بابا با کت و شلوار مشکی، و مادرم شاهزاده‌خانمِ جوان، لبخند بر لب، با لباسی سفید.
-note: "wedding night" → «عروسی» (P2); "dashing" dropped; the sentence is re-segmented (P5).
+FA: عکسی از شب عروسی پدر و مادرم بود. بابا با کت و شلوار مشکی‌اش خوش‌تیپ بود و مادرم در لباس سفید، شاهزاده‌خانمی جوان و لبخند بر لب.
+note: «شب» and "dashing" («خوش‌تیپ») are kept; the published text dropped both (P2, P59). Two sentences (P5); a verb carries "dashing" (P3).
 
 **2.**
 EN: Here was Baba and his best friend and business partner, Rahim Khan, standing outside our house, neither one smiling. I am a baby in that photograph and Baba is holding me, looking tired and grim.
-FA: در یکی از عکس‌ها بابا در کنار بهترین دوست و شریکِ تجاری‌اش، رحیم خان، جلو خانه ایستاده بودند و هیچ‌کدام لبخند نمی‌زدند؛ من توی عکس بچه بودم و در بغل بابا، بابا خسته و گرفته به نظر می‌رسید.
-note: "business partner" → «شریکِ تجاری» (P4); "grim" → «گرفته»; clause boundaries re-segmented (P5).
+FA: در یکی از عکس‌ها بابا و بهترین دوست و شریک تجاری‌اش، رحیم‌خان، جلوی خانه‌مان ایستاده بودند و هیچ‌کدام لبخند نمی‌زدند. در آن عکس من نوزادم و بابا بغلم کرده؛ خسته و گرفته به نظر می‌رسد.
+note: two people take a plural verb; the run-on is split; the photo stays in the present, as in the source (P59). *business partner* → «شریک تجاری» (P4); *grim* → «گرفته» (P3, P4).
 
 **3.**
 EN: I'm in his arms, but it's Rahim Khan's pinky my fingers are curled around.
-FA: … دستم انگشتِ کوچکِ رحیم خان را گرفته بود.
-note: it-cleft flattened to plain S-O-V (P1); "pinky" → «انگشتِ کوچک».
+FA: در بغلش هستم، اما انگشت‌هایم دور انگشت کوچک رحیم‌خان حلقه شده.
+note: it-cleft → plain clause; «اما» keeps the contrast (P1). "pinky" → «انگشت کوچک».
 
 **4.**
 EN: Upstairs was my bedroom, Baba's room, and his study, also known as "the smoking room," which perpetually smelled of tobacco and cinnamon.
-FA: اتاقِ خوابِ من و بابا و اتاقِ کارش که به آن «اتاقِ دخانیات» هم می‌گفتند و مدام بوی تنباکو و دارچین می‌داد، در طبقهٔ بالا بود.
-note: location and copula moved to the end (P6); "smoking room" → «دخانیات» (P7); "perpetually" → «مدام».
+FA: اتاق خواب من، اتاق بابا و اتاق کارش طبقهٔ بالا بود. به اتاق کار «اتاق دخانیات» هم می‌گفتند و همیشه بوی تنباکو و دارچین می‌داد.
+note: three rooms stay three (the published «اتاق خواب من و بابا» merged two); the long relative clause becomes its own sentence (P5, P6). "smoking room": «اتاق دخانیات» is the published, literary choice; «اتاق سیگار» is the everyday term (P7).
 
 **5.**
 EN: They stuffed their pipes (except Baba always called it "fattening the pipe") and discussed their favorite three topics: politics, business, soccer.
-FA: پیپ‌های خود را پر می‌کردند – بابا به این می‌گفت «هموار کردنِ پیپ» – و از سه موضوعِ دلخواهِ خود، سیاست، کسب‌وکار و فوتبال حرف می‌زدند.
-note: reflexive «خود» for "their" (P10); "business" → «کسب‌وکار» (P7).
+FA: پیپ‌هایشان را پر می‌کردند (البته بابا همیشه به این کار می‌گفت «چاق کردن پیپ») و از سه موضوع محبوبشان حرف می‌زدند: سیاست، کسب‌وکار و فوتبال.
+note: "fattening the pipe" is Hosseini's English gloss of the Persian idiom «چاق کردن» (as in «قلیان چاق کردن»), so it goes back to the idiom; the published «هموار کردن» means "to level". "always" is kept (P59); "business" → «کسب‌وکار» (P7); the clitic «شان» for "their" (P10).
 
 **6.**
 EN: "Go on, now," he'd say. "This is grown-ups' time. Why don't you go read one of those books of yours?"
-FA: … می‌گفت: «برو دیگه، یالا. الان وقتِ بزرگ‌ترهاست. چرا نمی‌ری یکی از اون کتاب‌هات رو بخونی؟»
-note: casual register, spoken forms (P8). The published edition uses the gruffer «بزن بچاک»; pick by the speaker.
+FA: … می‌گفت: «برو دیگه، یالا. الان وقت بزرگ‌ترهاست. چرا نمی‌ری یکی از اون کتاب‌هات رو بخونی؟»
+note: casual register, spoken forms (P8). The published edition uses the gruffer «بزن بچاک»; pick by the speaker. «بزرگ‌ترها» is the ordinary word here; a famous book may have its own (P60).
 
 **7.**
 EN: The microwave had just beeped when the lights went out, and the music disappeared.
-FA: همزمان با صدای بوقِ مایکروفر، برق هم رفت و موسیقی قطع شد.
-note: "had just X when Y" → simultaneity frame (P11); "the lights went out" → «برق رفت» (P12).
+FA: مایکروفر تازه بوق زده بود که برق رفت و موسیقی قطع شد.
+note: "had just X when Y" → «تازه … بود که» (P11); a power cut → «برق رفت» (P12).
 
 **8.**
 EN: "Perfect timing," Shoba said.
@@ -292,12 +350,12 @@ note: stock exclamation, not a calque (P13).
 **9.**
 EN: "How about telling each other something we've never told before."
 FA: «موافقی هر کدام یک چیزی بگوییم که تا حالا به هم نگفته‌ایم؟»
-note: suggestion frame "how about…?" → «موافقی…؟» (P13).
+note: suggestion frame "how about…?" → «موافقی…؟»; «به هم» in dialogue (P13).
 
 **10.**
 EN: He thought back to their first meeting, four years earlier at a lecture hall in Cambridge, where a group of Bengali poets were giving a recital.
-FA: به اولین برخوردشان فکر کرد؛ چهار سال پیش در سالن کنفرانسی در کمبریج هنگامِ شعرخوانیِ تعدادی از شاعران بنگالی.
-note: relative clause "where … were giving a recital" compressed to a noun phrase (P14).
+FA: یاد اولین دیدارشان افتاد، چهار سال پیش در سالن سخنرانی‌ای در کمبریج، هنگام شعرخوانی گروهی از شاعران بنگالی.
+note: the relative clause "where … were giving a recital" is compressed to a noun phrase (P14). "lecture hall" → «سالن سخنرانی» (the published «سالن کنفرانس» is a conference room).
 
 **11.**
 EN: I left India in 1964 with a certificate in commerce and the equivalent, in those days, of ten dollars to my name.
@@ -308,3 +366,63 @@ note: "to my name" → «دار و ندار» (P37); Persian digits; the sentenc
 EN: "Isn't that the day India got its independence?" "Yes," said my father.
 FA: «مگر آن روز، روز استقلال هند نیست؟» پدرم گفت: «چرا، هست.»
 note: «چرا» affirms a negative question (P35).
+
+---
+
+# Liberties seen in published literary translations (do not apply by default)
+
+These entries record what published translators did in fiction. They are not errors in those
+books, but each one adds, drops or replaces content, so P59 rules them out by default. Use one only
+when all three hold: the text is literary fiction, the user asked for a free or literary rendering,
+and the liberty doesn't invent a quotation, drop a detail that matters, or replace a proper noun.
+Each entry gives the faithful default.
+
+## P2 · Dropping a word the context implies
+- Seen: *my parents' wedding night* → «عروسی پدر و مادرم»
+- Default: «شب عروسی پدر و مادرم». «شب عروسی» is ordinary Persian; keep «شب» when the source says night.
+
+## P18 · Rendering by sense when the literal reads flat
+- Seen: *But it wasn't a consolation.* → «اما این فکرها دیگر فایده‌ای نداشت» (adds "these thoughts" and "anymore")
+- Default: «اما تسلی‌بخش نبود»
+
+## P23 · Domesticating names, places and items
+- Seen: *Haymarket* → «بازار»; *yams* → «سیب‌زمینی»
+- Default: keep the proper noun («هی‌مارکت») and the specific item; add a short gloss or footnote if the reader needs it.
+- The right Persian term is not domestication: *artichoke* → «کنگر فرنگی» (plain «کنگر» is a different plant); *plum* → «آلو» («آلوچه» only for the small sour kind).
+
+## P25 · Adding affective particles
+- Seen: *It must have been so hot* (of a baby) → «فکر می‌کنم طفلکی … داشت می‌سوخت» (adds «طفلکی»)
+- Default: «حتماً خیلی گرمش بوده». Epistemic *must have* is «حتماً / لابد»; «فکر می‌کنم» is weaker (`lexicon.md`, hedge table).
+
+## P26 · Turning reported speech into a quotation
+- Seen: *She thanked him.* → «گفت: «متشکرم!»»
+- Default: «از او تشکر کرد». In news and nonfiction an invented quotation is a fabricated fact; never do it there.
+
+## P33 · Replacing an object with a situation
+- Seen: *didn't own a stove* → «شرایط پختن غذا فراهم نبود» (the stove is gone)
+- Default: «اجاق نداشت»
+- Naming a foreign concept with its established Persian term is not a liberty: *graduate dormitory* → «خوابگاه دانشجویان تحصیلات تکمیلی»; *comic books* → «کتاب‌های کمیک / مصور» («طنز» is wrong).
+
+## P39 · Adding a motion or gathering verb
+- Seen: *ate on a table* → «دور میز حلقه می‌زدیم و با دست می‌خوردیم» (adds the circle)
+- Default: «سر میز غذا می‌خوردیم»
+
+## P41 · Unpacking a phrasal verb into extra actions
+- Seen: *moved out* → «اثاثش را جمع می‌کرد و می‌رفت» (adds the packing)
+- Default: «اسباب‌کشی می‌کرد» / «از آنجا می‌رفت»
+
+## P45 · Replacing a cultural image with its meaning
+- Seen: *an English cup of tea* (meaning gentility) → «آداب و رسوم انگلیسی»
+- Default: keep the image when the context makes it readable («یک فنجان چای انگلیسی»); re-express it only when Persian readers would miss or misread it (P63).
+
+## P48 · Turning a reported notice into sign text
+- Seen: *a sign said cooking was forbidden* → «تابلوی «آشپزی اکیداً ممنوع!»» (invents the wording and adds «اکیداً»)
+- Default: «روی تابلویی نوشته بود که آشپزی ممنوع است»
+
+## P50 · Adding sense details
+- Seen: *sirens heralded endless emergencies* → «صدای آژیر و نور چراغ‌گردان… تمامی نداشت» (adds the flashing lights)
+- Default: «آژیرها از حادثه‌هایی بی‌پایان خبر می‌دادند»
+
+## P55 · Turning a manner adverb into a reason
+- Seen: *adding tentatively* → «محض احتیاط اضافه کردم» (*just in case*)
+- Default: «با تردید اضافه کردم» / «با احتیاط اضافه کردم»
